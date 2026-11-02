@@ -7,7 +7,8 @@
     "build": "vite build",
     "check": "node src/lib/contours.check.js",
     "dev:local": "vite --mode localstack",
-    "check:rls": "node supabase/tests/rls.check.mjs"
+    "check:rls": "node supabase/tests/rls.check.mjs",
+    "dev:offline": "vite --mode offline --port 5180"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.118.0",
